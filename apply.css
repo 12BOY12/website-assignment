@@ -1,0 +1,103 @@
+/* RESET + BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #fdfdfd;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1a1a2e;
+    padding: 1.2rem;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #007bff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.active {
+    color: #007bff !important;
+}
+
+/* PAGE LAYOUT */
+.container {
+    max-width: 800px;
+    margin: 4rem auto;
+    padding: 0 20px;
+}
+
+/* APPLY FORM SECTION */
+.apply-section {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.apply-section h2 {
+    margin-bottom: 20px;
+    color: #1a1a2e;
+}
+
+/* FORM ELEMENTS */
+.apply-form input,
+.apply-form select,
+.apply-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.apply-form textarea {
+    resize: none;
+}
+
+/* BUTTON */
+.btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
